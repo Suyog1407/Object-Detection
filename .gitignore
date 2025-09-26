@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Model files (optional, comment if you want to keep in repo)
+*.pt
+*.caffemodel
+*.prototxt
